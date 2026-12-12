@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td>
-      <a href="https://github.com/ubert-guertin-saas"> 
+      <a href="https://github.com/ubert-guertin-saas">
         <img src="./saas_link.png" width="50">
       </a>
     </td>
@@ -9,6 +9,7 @@
       <a href="https://github.com/ubert-guertin-saas"><strong>SaaS Projects</strong></a>
     </td>
   </tr>
+
   <tr>
     <td>
       <a href="https://github.com/ubert-guertin-games">
@@ -19,6 +20,18 @@
       <a href="https://github.com/ubert-guertin-games"><strong>Video Game Projects</strong></a>
     </td>
   </tr>
+
+  <tr>
+    <td>
+      <a href="https://github.com/orgs/ubert-guertin-ai/repositories">
+        <img src="./ai.jpeg" width="50">
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/orgs/ubert-guertin-ai/repositories"><strong>Artificial Intelligence Projects</strong></a>
+    </td>
+  </tr>
+
   <tr>
     <td>
       <a href="https://github.com/orgs/ubert-guertin-nix/repositories">
@@ -29,6 +42,7 @@
       <a href="https://github.com/orgs/ubert-guertin-nix/repositories"><strong>Nix Projects</strong></a>
     </td>
   </tr>
+
   <tr>
     <td>
       <a href="https://github.com/orgs/ubert-guertin-school/repositories">
@@ -49,4 +63,5 @@
       <a href="https://github.com/orgs/ubert-guertin-archives/repositories"><strong>Archives...</strong></a>
     </td>
   </tr>
+
 </table>
